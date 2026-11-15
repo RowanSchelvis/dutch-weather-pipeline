@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.cache.sqlite
+.cache/
+.env
+data/raw/
