@@ -23,6 +23,7 @@ def create_session() -> requests.Session:
 
     session = requests.Session()
     session.mount("https://", adapter)
+    session.mount("http://", adapter)
 
     return session
 
